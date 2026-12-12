@@ -1,7 +1,5 @@
 {
-  "Games":"https://ссылка на game.json",
-  "Applications":"https://ссылка на app.json",
-  "Services":"https://ссылка на ser.json"
+  "Games":"https://eso-net-live.github.io/ESO-STORE/game.json",
+  "Applications":"https://eso-net-live.github.io/ESO-STORE/app.json",
+  "Services":"https://eso-net-live.github.io/ESO-STORE/ser.json"
 }
-
-//Это демонстративное файл, который находится в 

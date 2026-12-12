@@ -1,0 +1,9 @@
+#SGAM
+# EVOS optional lightweight background service.
+RAISE INFO "EVOS_MONITOR" "EVOS 0.2 monitor service started"
+WAIT 60000
+NOTIFY EVOS 0.2 service is alive
+WAIT 60000
+RAISE INFO "EVOS_MONITOR" "EVOS 0.2 background heartbeat"
+WAIT 60000
+END

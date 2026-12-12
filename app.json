@@ -1,10 +1,10 @@
 {
   "1":{
     "name": "EVSO OS",
-    "version":"1.0",
+    "version":"0.1",
     "author":"ESO OS",
     "description":"лол система в системе",
-    "AppUrl":{"ссылка на os.GAM который будет скачиватся в папку приложения", "Может потребовать несколько файлов для работов, но система скачивает и раскидует по папкам, GAM и файл в app, Sgam в services"},
-    "Size":"2,1 KB"
+    "AppUrl":{"https://eso-net-live.github.io/ESO-STORE/EVOS.GAM","https://eso-net-live.github.io/ESO-STORE/EVOS_MONITOR.SGAM"},
+    "Size":"5 KB"
   }
 }
